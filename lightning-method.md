@@ -1,0 +1,1 @@
+<a href="http://lightningtherapy.jimdo.com">lightning method</a>
